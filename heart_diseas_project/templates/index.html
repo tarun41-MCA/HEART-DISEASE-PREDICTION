@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Heart Disease Prediction</title>
+
+  <!-- Google Fonts & Icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(45deg, #66aaff, #a7c6ed);
+      animation: heartbeatBackground 6s ease-in-out infinite;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .overlay {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      border: 2px solid rgba(255, 255, 255, 0.3);
+      padding: 40px;
+      border-radius: 20px;
+      width: 90%;
+      max-width: 600px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+      animation: fadeIn 1s ease-in-out;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      color: #004466;
+      text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+      margin-bottom: 20px;
+    }
+
+    h1 i {
+      color: red;
+      margin-right: 10px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      color: #333;
+      margin-bottom: 30px;
+    }
+
+    .btn-custom {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 15px 25px;
+      margin: 10px;
+      font-size: 1.1rem;
+      color: #fff;
+      background: #0099cc;
+      border: none;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: 0.3s ease;
+      box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn-custom:hover {
+      background: #0077b5;
+      transform: translateY(-2px);
+    }
+
+    .btn-custom i {
+      margin-right: 10px;
+    }
+
+    footer {
+      margin-top: 30px;
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    @keyframes heartbeatBackground {
+      0%, 100% {
+        background-color: #66aaff;
+      }
+      50% {
+        background-color: #a7c6ed;
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @media (max-width: 480px) {
+      h1 {
+        font-size: 2rem;
+      }
+
+      .btn-custom {
+        font-size: 1rem;
+        padding: 12px 20px;
+        margin: 8px;
+      }
+
+      .overlay {
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay">
+    <h1><i class="fas fa-heartbeat fa-beat"></i> Heart Disease Prediction</h1>
+    <p class="mb-4">Choose the type of prediction you want to proceed with:</p>
+
+    <a href="/basic_form" class="btn-custom">
+      <i class="fas fa-user-check"></i> Basic Prediction (Self Report)
+    </a>
+
+    <a href="/detailed_form" class="btn-custom">
+      <i class="fas fa-file-medical"></i> Detailed Prediction (Medical Report)
+    </a>
+
+    <footer>
+      © 2025 Heart Health Assistant. Designed for patient care.
+    </footer>
+  </div>
+</body>
+</html>

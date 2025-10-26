@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Heart Disease Prediction Result</title>
+
+  <!-- Google Fonts: Roboto -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- FontAwesome for Heart Icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <style>
+    /* === Global Styles and Reset === */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #66aaff, #a7c6ed);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      color: #004466;
+      overflow-x: hidden;
+      animation: backgroundPulse 8s ease-in-out infinite;
+    }
+
+    /* Heartbeat background color animation */
+    @keyframes backgroundPulse {
+      0%,
+      100% {
+        background-color: #66aaff;
+      }
+
+      50% {
+        background-color: #a7c6ed;
+      }
+    }
+
+    /* === Card Container with glassmorphism === */
+    .result-card {
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(12px);
+      border-radius: 12px;
+      box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+      padding: 40px 50px;
+      max-width: 450px;
+      width: 100%;
+      text-align: center;
+      border: 1.5px solid rgba(255, 255, 255, 0.3);
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      animation: fadeInUp 1.2s ease forwards;
+    }
+
+    /* Fade in + slide up animation */
+    @keyframes fadeInUp {
+      0% {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* === Heading Styles with heartbeat icon === */
+    .result-card h1 {
+      font-weight: 700;
+      font-size: 2.8rem;
+      margin-bottom: 16px;
+      color: #1a237e; /* deep blue */
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      user-select: none;
+      text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Heartbeat animation for icon */
+    .heart-icon {
+      color: #e53935;
+      font-size: 2.8rem;
+      animation: heartbeat 1.5s ease-in-out infinite;
+      transform-origin: center;
+    }
+
+    @keyframes heartbeat {
+      0%,
+      100% {
+        transform: scale(1);
+      }
+
+      50% {
+        transform: scale(1.2);
+      }
+    }
+
+    /* Result Text styling */
+    .result-card h2 {
+      margin-top: 20px;
+      font-size: 1.8rem;
+      font-weight: 600;
+      padding: 20px 30px;
+      border-radius: 12px;
+      min-height: 80px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      user-select: none;
+      color: #004466;
+      text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      box-sizing: border-box;
+      background: rgba(255, 255, 255, 0.15);
+      box-shadow: 0 0 20px rgba(102, 170, 255, 0.4);
+    }
+
+    /* Result type specific backgrounds */
+    .ok {
+      background-color: #e8f5e9;
+      color: #1b5e20;
+      box-shadow: 0 0 20px rgba(27, 94, 32, 0.5);
+    }
+
+    .warn {
+      background-color: #ffebee;
+      color: #b71c1c;
+      box-shadow: 0 0 20px rgba(183, 28, 28, 0.5);
+    }
+
+    /* Recommendation button */
+    .recommendation-btn {
+      margin-top: 30px;
+      padding: 14px 36px;
+      border: none;
+      border-radius: 10px;
+      background-color: #1a237e;
+      color: white;
+      font-weight: 700;
+      font-size: 1.15rem;
+      cursor: pointer;
+      box-shadow: 0 6px 14px rgba(26, 35, 126, 0.5);
+      transition: all 0.3s ease;
+      text-decoration: none;
+      display: inline-block;
+      user-select: none;
+    }
+
+    .recommendation-btn:hover {
+      background-color: #283593;
+      box-shadow: 0 8px 20px rgba(40, 53, 147, 0.7);
+      transform: translateY(-3px);
+    }
+
+    /* Back Button inside card and centered */
+    .back-home {
+      margin-top: 40px;
+      padding: 12px 28px;
+      background-color: #1a237e;
+      color: white;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      box-shadow: 0 6px 14px rgba(26, 35, 126, 0.5);
+      transition: background-color 0.3s ease, transform 0.3s ease;
+      display: inline-block;
+      user-select: none;
+    }
+
+    .back-home:hover {
+      background-color: #283593;
+      transform: translateY(-2px);
+    }
+
+    /* Responsive */
+    @media (max-width: 480px) {
+      .result-card {
+        padding: 30px 25px;
+        width: 95%;
+      }
+
+      .result-card h1 {
+        font-size: 2rem;
+      }
+
+      .result-card h2 {
+        font-size: 1.4rem;
+        min-height: 60px;
+      }
+
+      .recommendation-btn,
+      .back-home {
+        font-size: 1rem;
+        padding: 12px 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="result-card">
+    <!-- Heading with heartbeat heart icon -->
+    <h1>
+      <i class="fas fa-heartbeat heart-icon"></i>
+      {{ model }}
+    </h1>
+
+    <!-- Result Text -->
+    <!-- Add class dynamically based on result: "ok" or "warn" -->
+    <h2 class="{{ 'warn' if 'NOT' in result else 'ok' }}">
+      {{ result }}
+    </h2>
+
+    <!-- Conditional Recommendation Button -->
+    {% if "NOT" not in result %}
+    <a href="{{ url_for('recemenditions') }}" class="recommendation-btn">
+      Get Recommendations to Improve Heart Health
+    </a>
+    {% endif %}
+
+    <!-- Back to home link inside card -->
+    <a href="/" class="back-home">🔙 Back to Home</a>
+  </div>
+
+  <!-- Optional JS (if you want to add interaction later) -->
+  <script>
+    // Future JS for interaction or animations if needed
+  </script>
+</body>
+
+</html>

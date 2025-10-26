@@ -1,0 +1,51 @@
+{
+  "Monday": {
+    "8 AM": "Oatmeal with fresh berries",
+    "11 AM": "Greek yogurt with nuts and honey",
+    "2 PM": "Grilled chicken salad with olive oil",
+    "5 PM": "Steamed vegetables and quinoa",
+    "8 PM": "Herbal tea and fruit"
+  },
+  "Tuesday": {
+    "8 AM": "Green smoothie bowl with spinach & banana",
+    "11 AM": "Lentil soup with whole grain bread",
+    "2 PM": "Baked salmon with roasted broccoli",
+    "5 PM": "Mixed green salad with nuts and seeds",
+    "8 PM": "Fresh fruit salad"
+  },
+  "Wednesday": {
+    "8 AM": "Berry smoothie bowl with chia seeds",
+    "11 AM": "Whole grain turkey sandwich with veggies",
+    "2 PM": "Brown rice with mixed vegetable stir fry",
+    "5 PM": "Chickpea salad with lemon dressing",
+    "8 PM": "Herbal tea and almonds"
+  },
+  "Thursday": {
+    "8 AM": "Whole grain avocado toast with tomatoes",
+    "11 AM": "Veggie omelette with spinach",
+    "2 PM": "Grilled vegetables and whole wheat pasta",
+    "5 PM": "Quinoa bowl with chickpeas and veggies",
+    "8 PM": "Fresh fruit and nuts"
+  },
+  "Friday": {
+    "8 AM": "Fresh fruit salad with nuts",
+    "11 AM": "Greek yogurt with honey and seeds",
+    "2 PM": "Grilled chicken breast with salad",
+    "5 PM": "Steamed broccoli and brown rice",
+    "8 PM": "Herbal tea and a small piece of dark chocolate"
+  },
+  "Saturday": {
+    "8 AM": "Veggie omelette with whole grain toast",
+    "11 AM": "Mixed green salad with nuts and seeds",
+    "2 PM": "Baked fish with steamed veggies",
+    "5 PM": "Lentil soup with veggies",
+    "8 PM": "Fresh fruit and herbal tea"
+  },
+  "Sunday": {
+    "8 AM": "Berry smoothie bowl with chia seeds",
+    "11 AM": "Roasted vegetables with lentils",
+    "2 PM": "Grilled chicken with brown rice",
+    "5 PM": "Mixed green salad with olive oil",
+    "8 PM": "Herbal tea and nuts"
+  }
+}

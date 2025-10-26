@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Heart Disease Risk: Dos, Don'ts & Diet Plan</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+  /* Reset */
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    background: linear-gradient(45deg, #66aaff, #a7c6ed);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+
+  .container {
+    max-width: 960px;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    padding: 30px 40px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  }
+
+  header {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+
+  header h1 {
+    font-size: 2.4rem;
+    color: #004466;
+    font-weight: 700;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.15);
+  }
+
+  /* Dos & Don'ts Section */
+  .dos-donts {
+    display: flex;
+    gap: 30px;
+    margin-bottom: 50px;
+    flex-wrap: wrap;
+  }
+
+  .dos, .donts {
+    flex: 1 1 300px;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 14px;
+    padding: 25px 20px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    border: 1.5px solid #66aaff;
+  }
+
+  .dos h2, .donts h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #004466;
+    font-weight: 600;
+  }
+
+  ul {
+    list-style: none;
+    padding-left: 0;
+  }
+
+  ul li {
+    margin-bottom: 14px;
+    font-size: 1.1rem;
+    line-height: 1.4;
+    position: relative;
+    padding-left: 28px;
+    color: #222;
+  }
+
+  .dos ul li::before {
+    content: '✔';
+    position: absolute;
+    left: 0;
+    color: #0099cc;
+    font-weight: 700;
+    font-size: 1.2rem;
+    top: 1px;
+  }
+
+  .donts ul li::before {
+    content: '✖';
+    position: absolute;
+    left: 0;
+    color: #cc3300;
+    font-weight: 700;
+    font-size: 1.2rem;
+    top: 1px;
+  }
+
+  /* Weekly Diet Plan */
+  .diet-plan h2 {
+    text-align: center;
+    margin-bottom: 35px;
+    color: #004466;
+    font-weight: 700;
+  }
+
+  .day-card {
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 16px;
+    margin-bottom: 22px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+    border: 1.5px solid #66aaff;
+    overflow: hidden;
+  }
+
+  .day-header {
+    background-color: #66aaff;
+    color: white;
+    padding: 18px 25px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1.3rem;
+    user-select: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s ease;
+  }
+
+  .day-header:hover {
+    background-color: #3399ff;
+  }
+
+  .day-content {
+    padding: 18px 25px;
+    display: none;
+    background: #f0f8ff;
+  }
+
+  .food-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 14px;
+    font-size: 1.1rem;
+    color: #004466;
+  }
+
+  /* Arrow Icon */
+  .arrow {
+    font-size: 1.4rem;
+    transition: transform 0.3s ease;
+  }
+
+  .arrow.rotate {
+    transform: rotate(90deg);
+  }
+
+  /* Responsive */
+  @media (max-width: 640px) {
+    .dos-donts {
+      flex-direction: column;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>Heart Disease Risk: Dos & Don'ts + Weekly Diet Plan</h1>
+  </header>
+
+  <!-- Dos and Don'ts Section -->
+  <section class="dos-donts">
+    <div class="dos">
+      <h2>Dos</h2>
+      <ul>
+        <li>Eat plenty of fruits and vegetables rich in antioxidants.</li>
+        <li>Engage in regular physical activity like walking or cycling.</li>
+        <li>Maintain a healthy weight through balanced meals.</li>
+        <li>Stay hydrated by drinking adequate water daily.</li>
+        <li>Manage stress with meditation or yoga.</li>
+        <li>Get regular health check-ups and monitor your heart health.</li>
+      </ul>
+    </div>
+    <div class="donts">
+      <h2>Don'ts</h2>
+      <ul>
+        <li>Avoid excessive salt, sugar, and saturated fats.</li>
+        <li>Do not smoke or use tobacco products.</li>
+        <li>Limit alcohol consumption to moderate levels.</li>
+        <li>Avoid processed and fried foods.</li>
+        <li>Don't skip meals or indulge in overeating.</li>
+        <li>Avoid stressful environments when possible.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Weekly Diet Plan Section -->
+  <section class="diet-plan">
+    <h2>Weekly Diet Plan (Hourly Breakdown)</h2>
+
+    <div class="day-card">
+      <div class="day-header">
+        Monday
+        <span class="arrow">&#9654;</span>
+      </div>
+      <div class="day-content">
+        <div class="food-item"><strong>8 AM:</strong> Oatmeal with fresh berries</div>
+        <div class="food-item"><strong>11 AM:</strong> Greek yogurt with nuts and honey</div>
+        <div class="food-item"><strong>2 PM:</strong> Grilled chicken salad with olive oil</div>
+        <div class="food-item"><strong>5 PM:</strong> Steamed vegetables and quinoa</div>
+        <div class="food-item"><strong>8 PM:</strong> Herbal tea and fruit</div>
+      </div>
+    </div>
+
+    <div class="day-card">
+      <div class="day-header">
+        Tuesday
+        <span class="arrow">&#9654;</span>
+      </div>
+      <div class="day-content">
+        <div class="food-item"><strong>8 AM:</strong> Green smoothie bowl with spinach & banana</div>
+        <div class="food-item"><strong>11 AM:</strong> Lentil soup with whole grain bread</div>
+        <div class="food-item"><strong>2 PM:</strong> Baked salmon with roasted broccoli</div>
+        <div class="food-item"><strong>5 PM:</strong> Mixed green salad with nuts and seeds</div>
+        <div class="food-item"><strong>8 PM:</strong> Fresh fruit salad</div>
+      </div>
+    </div>
+
+    <div class="day-card">
+      <div class="day-header">
+        Wednesday
+        <span class="arrow">&#9654;</span>
+      </div>
+      <div class="day-content">
+        <div class="food-item"><strong>8 AM:</strong> Berry smoothie bowl with chia seeds</div>
+        <div class="food-item"><strong>11 AM:</strong> Whole grain turkey sandwich with veggies</div>
+        <div class="food-item"><strong>2 PM:</strong> Brown rice with mixed vegetable stir fry</div>
+        <div class="food-item"><strong>5 PM:</strong> Chickpea salad with lemon dressing</div>
+        <div class="food-item"><strong>8 PM:</strong> Herbal tea and almonds</div>
+      </div>
+    </div>
+
+    <div class="day-card">
+      <div class="day-header">
+        Thursday
+        <span class="arrow">&#9654;</span>
+      </div>
+      <div class="day-content">
+        <div class="food-item"><strong>8 AM:</strong> Whole grain avocado toast with tomatoes</div>
+        <div class="food-item"><strong>11 AM:</strong> Veggie omelette with spinach</div>
+        <div class="food-item"><strong>2 PM:</strong> Grilled vegetables and whole wheat pasta</div>
+        <div class="food-item"><strong>5 PM:</strong> Quinoa bowl with chickpeas and veggies</div>
+        <div class="food-item"><strong>8 PM:</strong> Fresh fruit and nuts</div>
+      </div>
+    </div>
+
+    <div class="day-card">
+      <div class="day-header">
+        Friday
+        <span class="arrow">&#9654;</span>
+      </div>
+      <div class="day-content">
+        <div class="food-item"><strong>8 AM:</strong> Fresh fruit salad with nuts</div>
+        <div class="food-item"><strong>11 AM:</strong> Greek yogurt with honey and seeds</div>
+        <div class="food-item"><strong>2 PM:</strong> Grilled chicken breast with salad</div>
+        <div class="food-item"><strong>5 PM:</strong> Steamed broccoli and brown rice</div>
+        <div class="food-item"><strong>8 PM:</strong> Herbal tea and a small piece of dark chocolate</div>
+      </div>
+    </div>
+
+    <div class="day-card">
+      <div class="day-header">
+        Saturday
+        <span class="arrow">&#9654;</span>
+      </div>
+      <div class="day-content">
+        <div class="food-item"><strong>8 AM:</strong> Veggie omelette with whole grain toast</div>
+        <div class="food-item"><strong>11 AM:</strong> Mixed green salad with nuts and seeds</div>
+        <div class="food-item"><strong>2 PM:</strong> Baked fish with steamed veggies</div>
+        <div class="food-item"><strong>5 PM:</strong> Lentil soup with veggies</div>
+        <div class="food-item"><strong>8 PM:</strong> Fresh fruit and herbal tea</div>
+      </div>
+    </div>
+
+    <div class="day-card">
+      <div class="day-header">
+        Sunday
+        <span class="arrow">&#9654;</span>
+      </div>
+      <div class="day-content">
+        <div class="food-item"><strong>8 AM:</strong> Berry smoothie bowl with chia seeds</div>
+        <div class="food-item"><strong>11 AM:</strong> Roasted vegetables with lentils</div>
+        <div class="food-item"><strong>2 PM:</strong> Grilled chicken with brown rice</div>
+        <div class="food-item"><strong>5 PM:</strong> Mixed green salad with olive oil</div>
+        <div class="food-item"><strong>8 PM:</strong> Herbal tea and nuts</div>
+      </div>
+    </div>
+
+  </section>
+</div>
+
+<script>
+  // Toggle day content display on header click
+  document.querySelectorAll('.day-header').forEach(header => {
+    header.addEventListener('click', () => {
+      const content = header.nextElementSibling;
+      const arrow = header.querySelector('.arrow');
+      if (content.style.display === 'block') {
+        content.style.display = 'none';
+        arrow.classList.remove('rotate');
+      } else {
+        content.style.display = 'block';
+        arrow.classList.add('rotate');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
